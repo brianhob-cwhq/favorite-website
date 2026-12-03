@@ -1,8 +1,23 @@
+@import url('https://fonts.googleapis.com/css2?family=Cherry+Bomb+One&family=IBM+Plex+Serif:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;0,900;1,400;1,700;1,900&display=swap');
+
 body{
     text-align: center;
-    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-family: 'Cherry Bomb One', 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    /* font-weight: lighter; */
 }
 
 div{
     margin-bottom: 20px;
+}
+
+body {
+    background-image: url("https://images.alphacoders.com/135/1354015.png");
+    background-size: cover;
+    color: white;
+    text-shadow: 0 0 1em rgb(18, 99, 174), 0 0 0.5em rgb(18, 99, 174), 0 0 0.2em rgb(18, 99, 174);
+}
+
+iframe {
+    width: 70%;
+    aspect-ratio: 16 / 9;
 }
